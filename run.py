@@ -8,6 +8,8 @@ Usage::
 from app import create_app
 from app.extensions import socketio
 
+import utils.transport
+import utils.session
 app = create_app()
 
 if __name__ == "__main__":
